@@ -40,7 +40,7 @@ dependencies {
     implementation 'org.junit.jupiter:junit-jupiter-engine:5.8.2'
 
 
-    implementation 'com.google.guava:guava:31.1-jre'
+    implementation 'com.google.guava:guava:33.6.0-jre'
 
     testImplementation group: 'org.mockito', name: 'mockito-core', version: '4.3.1'
 
